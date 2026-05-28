@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Biodata AYU</title>
+
+  <!-- kode untuk terhubung dengan CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card" id="biodataCard">
+    <h1>Biodata</h1>
+
+    <!-- tombol tampil -->
+  <button onclick="tampilBiodata()">
+    Tampilkan Biodata
+  </button>
+
+  <!-- tempat biodata muncul -->
+  <div id="biodata"></div>
+
+    <ul id="daftarHobi">
+      <li></li>
+    </ul>
+
+    <input type="text" id="inputHobi" placeholder="Masukkan hobi">
+
+    <button onclick="tambahHobi()">Tambah Hobi</button>
+    <button onclick="hapusHobi()">Hapus Semua</button>
+    
+    <!-- addEventListener -->
+    <button id="modeBtn">Ganti Tema</button>
+  </div>
+
+  <!-- kode untuk terhubung dengan JavaScript -->
+  <script src="main.js"></script>
+
+</body>
+</html>
